@@ -4,6 +4,7 @@
   "webDir": "www",
   "bundledWebRuntime": false,
   "server": {
+    "url": "https://med.workers.dev",
     "androidScheme": "https"
   }
 }
